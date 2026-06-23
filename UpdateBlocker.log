@@ -1,0 +1,88 @@
+[2026/06/23 周二 16:25:09.40] --- Script Cycle Start --- 
+[2026/06/23 周二 16:25:09.40] Stopping wuauserv 
+[SC] ControlService 失败 1062:
+
+服务尚未启动。
+
+[SC] ChangeServiceConfig 成功
+[SC] ChangeServiceConfig2 成功
+[2026/06/23 周二 16:25:09.48] Stopping WaaSMedicSvc 
+[SC] ControlService 失败 1062:
+
+服务尚未启动。
+
+操作成功完成。
+[2026/06/23 周二 16:25:09.51] Stopping UsoSvc 
+[SC] ControlService 失败 1062:
+
+服务尚未启动。
+
+[SC] ChangeServiceConfig 成功
+[SC] ChangeServiceConfig2 成功
+[2026/06/23 周二 16:25:09.57] --- Script Cycle End --- 
+[2026/06/23 周二 16:28:48.30] --- Script Cycle Start --- 
+[2026/06/23 周二 16:28:48.31] Stopping wuauserv 
+[SC] ControlService 失败 1062:
+
+服务尚未启动。
+
+[SC] ChangeServiceConfig 成功
+[SC] ChangeServiceConfig2 成功
+[2026/06/23 周二 16:28:48.38] Stopping WaaSMedicSvc 
+[SC] ControlService 失败 1062:
+
+服务尚未启动。
+
+操作成功完成。
+[2026/06/23 周二 16:28:48.42] Stopping UsoSvc 
+[SC] ControlService 失败 1062:
+
+服务尚未启动。
+
+[SC] ChangeServiceConfig 成功
+[SC] ChangeServiceConfig2 成功
+[2026/06/23 周二 16:28:48.49] --- Script Cycle End --- 
+[2026/06/23 周二 16:29:48.13] --- Script Cycle Start --- 
+[2026/06/23 周二 16:29:48.13] Stopping wuauserv 
+[SC] ControlService 失败 1062:
+
+服务尚未启动。
+
+[SC] ChangeServiceConfig 成功
+[SC] ChangeServiceConfig2 成功
+[2026/06/23 周二 16:29:48.18] Stopping WaaSMedicSvc 
+[SC] ControlService 失败 1062:
+
+服务尚未启动。
+
+操作成功完成。
+[2026/06/23 周二 16:29:48.23] Stopping UsoSvc 
+[SC] ControlService 失败 1062:
+
+服务尚未启动。
+
+[SC] ChangeServiceConfig 成功
+[SC] ChangeServiceConfig2 成功
+[2026/06/23 周二 16:29:48.27] --- Script Cycle End --- 
+[2026/06/23 周二 16:30:48.17] --- Script Cycle Start --- 
+[2026/06/23 周二 16:30:48.17] Stopping wuauserv 
+[SC] ControlService 失败 1062:
+
+服务尚未启动。
+
+[SC] ChangeServiceConfig 成功
+[SC] ChangeServiceConfig2 成功
+[2026/06/23 周二 16:30:48.21] Stopping WaaSMedicSvc 
+[SC] ControlService 失败 1062:
+
+服务尚未启动。
+
+操作成功完成。
+[2026/06/23 周二 16:30:48.26] Stopping UsoSvc 
+[SC] ControlService 失败 1062:
+
+服务尚未启动。
+
+[SC] ChangeServiceConfig 成功
+[SC] ChangeServiceConfig2 成功
+[2026/06/23 周二 16:30:48.31] --- Script Cycle End --- 
